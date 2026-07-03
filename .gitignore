@@ -1,0 +1,47 @@
+# Terraform
+
+.terraform/
+
+.terraform.lock.hcl
+
+*.tfstate
+
+*.tfstate.*
+
+crash.log
+
+override.tf
+
+override.tf.json
+
+terraform.tfvars
+
+*.auto.tfvars
+
+# Mac
+
+.DS_Store
+
+# VSCode
+
+.vscode/
+
+.idea/
+
+# Kubernetes
+
+kubeconfig
+
+# Secrets
+
+*.pem
+
+*.key
+
+*.json
+
+service-account.json
+
+# Logs
+
+*.log
